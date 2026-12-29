@@ -6,7 +6,7 @@ Welcome to my **Deep Learning Experiments** repository. This repository contains
 
 | Experiment No. | Experiment Title | Google Colab Link |
 |---|---|---|
-| 00 | Understand Your Data (Exploratory Data Analysis – EDA) | [Open Colab](https://colab.research.google.com/drive/14f9teVuDVTmRcfds4RMfCys3HCvuG_ze?usp=sharing) |
+| 00 | Understand Your Data (Exploratory Data Analysis – EDA) | [Open Colab](https://colab.research.google.com/drive/1zkZ3LCB96cZU7CPXRUIu1HUI0WH-dI_u?usp=sharing) |
 | 01 | Hands-on Practice with Python Libraries for Data Science and Deep Learning | [Open Colab](https://colab.research.google.com/drive/1bzU07R22QepqompudoSUmLPHtU4AKtMw?usp=sharing) |
 | 02 | Add Experiment Title Here | [Open Colab](PASTE_EXPERIMENT_02_COLAB_LINK_HERE) |
 | 03 | Add Experiment Title Here | [Open Colab](PASTE_EXPERIMENT_03_COLAB_LINK_HERE) |
